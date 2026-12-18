@@ -7,51 +7,51 @@
 }:
 
 let
-	version = "3.14";
+	version = "3.15";
 
 	releaseAssets = {
 		"pandoc-${version}-1-amd64.deb" = {
-			sha256 = "dedb81f20345b76d7168ba551d90abceb707977fece789a79874094fe3833915";
+			sha256 = "8cb01c687bb34322bbd52e8f159ef91132cba729030f047ffcb4a9cc8b2f35e4";
 			archiveType = "deb";
 		};
 		"pandoc-${version}-1-arm64.deb" = {
-			sha256 = "3e8e676a641ff752284d474951fe7a7f4a08c04cb3915fe0b20049c1be27f6c4";
+			sha256 = "78dd618967876d37e7afea776b0bf074a866751b28be55c44216c3fbae6f1794";
 			archiveType = "deb";
 		};
 		"pandoc-${version}-arm64-macOS.pkg" = {
-			sha256 = "33f1049a362f782b2f2ee81d99d110d0283047312650ce1ab7f5c9116ec9ca51";
+			sha256 = "26ae1eaa6cbd65c1295e98b6e19947f8062805c389330ff3a336f6447ef5128c";
 			archiveType = "pkg";
 		};
 		"pandoc-${version}-arm64-macOS.zip" = {
-			sha256 = "58d6593884fec9d4424b641b92503c316d9c36decb2891ff8d73ae74dd3b6304";
+			sha256 = "71b87dae3a842e217588afcc2a263562eed7e97c262b15793721d7a687f17903";
 			archiveType = "zip";
 		};
 		"pandoc-${version}-linux-amd64.tar.gz" = {
-			sha256 = "c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8";
+			sha256 = "b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac";
 			archiveType = "tar";
 		};
 		"pandoc-${version}-linux-arm64.tar.gz" = {
-			sha256 = "c692f3d78a415741bbbac4cdbbbe26fa7edca1f43d2301b982fbf4009cc8cf7f";
+			sha256 = "715e5137b7594c243c4f5462ebae6d62d9d3f5bfa826f4ae833ade5e40a07052";
 			archiveType = "tar";
 		};
 		"pandoc-${version}-windows-x86_64.msi" = {
-			sha256 = "7794998679a6afa1d7c3f7adee689aa17ed75e8a06faf2ed7c60a303bccfcf23";
+			sha256 = "ee057ff19edd83e57af263ec9cc3bfe4a788571f0d90640ce7069ec14ab051a1";
 			archiveType = "msi";
 		};
 		"pandoc-${version}-windows-x86_64.zip" = {
-			sha256 = "0144b96e8c7b023fd382ec5ef5bdc475e873f1019d6fa72502492df2c9a94a3b";
+			sha256 = "e2a4ef90759932b574f4e4afcf624b7f8b9b14cbba8744e86266a9096d351247";
 			archiveType = "zip";
 		};
 		"pandoc-${version}-x86_64-macOS.pkg" = {
-			sha256 = "145a39969291a8af79fe81037be3eb6e56511f0056b4dfd562571312f0b9b7c7";
+			sha256 = "7b3e937e82ee7c0333b2b96b1a62d68aca67074529cf441b2b761834d11ba33c";
 			archiveType = "pkg";
 		};
 		"pandoc-${version}-x86_64-macOS.zip" = {
-			sha256 = "891708579061e7b1c1a6ce0df30ebb3cb2b6d0ca045ed3c8554ab830c1e0c270";
+			sha256 = "90e0c66d00fb4dd2333c11d26498f57093548a68e58a1d0f5ffe874dd8624ca8";
 			archiveType = "zip";
 		};
 		"pandoc-${version}-wasm.zip" = {
-			sha256 = "84e1023db1892cfdeb9ee518b8d95e6f6c667bbde7c99f24ec889a2099367ee5";
+			sha256 = "0a8b2878dd7eb446387f52fc3b2fc5a51c2ce507c745a49900e597c13958b27c";
 			archiveType = "zip";
 		};
 	};
